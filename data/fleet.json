@@ -1,0 +1,171 @@
+{
+  "_what": "The ONE source for every price, term and car fact on the Blackline preview (rule: front and back together). Every section reads this file through blackline.js. null = not confirmed by Blackline yet: the page shows it as [to confirm]. Never fill a null with a guess. Sources: their draft site (blacklineautorentals.ca, 2026-11-27), their Instagram, Google listing; see projects/blackline-auto-rentals/blackline-auto-rentals.md.",
+  "updated": "2026-11-27",
+  "business": {
+    "name": "Blackline Auto Rentals",
+    "street": "Unit 20, 140 Regina Rd",
+    "city": "Vaughan, ON",
+    "postal": "L4L 8N1",
+    "phone": "437-346-6959",
+    "phone_tel": "+14373466959",
+    "hours": "Daily 12 to 7 pm, by reservation",
+    "open_from": 12,
+    "open_until": 19,
+    "timezone": "America/Toronto",
+    "instagram": "https://www.instagram.com/blacklineautorentalsinc/",
+    "instagram_handle": "@blacklineautorentalsinc",
+    "maps": "https://maps.app.goo.gl/4uXbiLDBUDVhcLji7",
+    "rating": 4.9,
+    "reviews_about": 100
+  },
+  "terms": {
+    "currency": "CAD",
+    "deposit": 1000,
+    "reserve_today": 250,
+    "deposit_at_pickup": 750,
+    "deposit_release": null,
+    "deposit_card": null,
+    "insurance_from": 39,
+    "insurance_unit": null,
+    "own_insurance_ok": true,
+    "km_per_day": null,
+    "km_extra_rate": null,
+    "mandatory_fees_confirmed": false,
+    "min_age": 19,
+    "min_age_confirmed": false,
+    "licence": "G2 or G",
+    "rental_day": "24-hour"
+  },
+  "cars": [
+    {
+      "id": "m4",
+      "num": "01",
+      "make": "BMW",
+      "model": "M4 Competition",
+      "short": "M4",
+      "stage": "Stage 2",
+      "body": "Coupe",
+      "rate": 350,
+      "line": "Matte black paint, yellow angel eyes and the longest build sheet of the three.",
+      "build": [
+        "Stage 2 tune",
+        "Project Gamma front-mount intakes",
+        "Downpipes",
+        "Full exhaust system"
+      ],
+      "photo": {
+        "wide": "img/m4-wide.webp",
+        "tall": "img/m4-tall.webp",
+        "wide_w": 1100,
+        "wide_h": 688,
+        "alt": "Blackline's matte black BMW M4 Competition with yellow angel-eye lights, parked on a rooftop at sunset"
+      },
+      "slides": [
+        {
+          "d": "img/lb/m4-1-d.webp",
+          "m": "img/lb/m4-1-m.webp",
+          "own": true,
+          "alt": "Blackline's matte black BMW M4 Competition from the front, yellow angel eyes on, in a parking lot under a cloudy sky"
+        },
+        {
+          "d": "img/lb/m4-2-d.webp",
+          "m": "img/lb/m4-2-m.webp",
+          "own": true,
+          "alt": "Blackline's BMW M4 Competition from the rear, tail lights on, parked under autumn trees"
+        },
+        {
+          "d": "img/lb/m4-3-d.webp",
+          "m": "img/lb/m4-3-m.webp",
+          "own": false,
+          "alt": "AI illustration: a matte black BMW M4 with yellow angel eyes on a black stage lit violet"
+        }
+      ]
+    },
+    {
+      "id": "e63",
+      "num": "02",
+      "make": "Mercedes-AMG",
+      "model": "E63 S",
+      "short": "E63 S",
+      "stage": "Stage 1",
+      "body": "Sedan",
+      "rate": 350,
+      "line": "Grey, a twin-turbo V8 and four doors.",
+      "build": [
+        "Stage 1 engine tune",
+        "Stage 1 transmission tune"
+      ],
+      "photo": {
+        "wide": "img/e63-wide.webp",
+        "tall": "img/e63-tall.webp",
+        "wide_w": 900,
+        "wide_h": 563,
+        "alt": "Blackline's grey Mercedes-AMG E63 S sedan, side view, parked on a driveway in autumn"
+      },
+      "slides": [
+        {
+          "d": "img/lb/e63-1-d.webp",
+          "m": "img/lb/e63-1-m.webp",
+          "own": true,
+          "alt": "Blackline's grey Mercedes-AMG E63 S from the side on a driveway"
+        },
+        {
+          "d": "img/lb/e63-2-d.webp",
+          "m": "img/lb/e63-2-m.webp",
+          "own": true,
+          "alt": "Blackline's Mercedes-AMG E63 S from the rear at night, tail lights red, driver door open"
+        },
+        {
+          "d": "img/lb/e63-3-d.webp",
+          "m": "img/lb/e63-3-m.webp",
+          "own": false,
+          "alt": "AI illustration: a grey Mercedes-AMG E63 S on a black stage lit violet"
+        }
+      ]
+    },
+    {
+      "id": "rs5",
+      "num": "03",
+      "make": "Audi",
+      "model": "RS5",
+      "short": "RS5",
+      "stage": "Stage 2",
+      "body": "4-door Sportback",
+      "rate": 250,
+      "line": "Black, quattro all-wheel drive, and rear lights that look unreal at night.",
+      "build": [
+        "Stage 2 tune",
+        "Downpipes",
+        "Exhaust system"
+      ],
+      "photo": {
+        "wide": "img/rs5-wide.webp",
+        "tall": "img/rs5-tall.webp",
+        "wide_w": 1100,
+        "wide_h": 688,
+        "alt": "Blackline's black Audi RS5 Sportback from the rear, two tail lights glowing, parked by the trees"
+      },
+      "slides": [
+        {
+          "d": "img/lb/rs5-1-d.webp",
+          "m": "img/lb/rs5-1-m.webp",
+          "own": true,
+          "alt": "Blackline's black Audi RS5 from the front on a gravel lane by the trees"
+        },
+        {
+          "d": "img/lb/rs5-2-d.webp",
+          "m": "img/lb/rs5-2-m.webp",
+          "own": true,
+          "alt": "Blackline's black Audi RS5 from the rear, tail lights glowing"
+        },
+        {
+          "d": "img/lb/rs5-3-d.webp",
+          "m": "img/lb/rs5-3-m.webp",
+          "own": false,
+          "alt": "AI illustration: a black Audi RS5 on a black stage lit violet"
+        }
+      ]
+    }
+  ],
+  "_slides": "Light Box slides per car: own=true is Blackline's own photo (caption 'Blackline's own'), own=false is an AI illustration from our film stills (caption 'AI illustration', truth line). d = 960x1200 desk, m = 640x800 phone."
+}
